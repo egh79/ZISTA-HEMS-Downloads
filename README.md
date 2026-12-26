@@ -2,7 +2,7 @@
 
 <p align="center" dir="rtl">با تعداد طبقات، تعداد واحدها و مشخصات لوله‌کشی، تجهیزات موردنیاز ساختمان را برآورد کنید و با قیمت‌های خودتان پیش‌فاکتور بگیرید.</p>
 
-<p align="center" dir="rtl"><a href="https://github.com/egh79/ZISTA-HEMS-Downloads/releases/download/v1.5.1/ZISTA-HEMS-Setup-1.5.1.exe"><img width="286" src="assets/download.png" alt="دانلود مستقیم ZISTA-HEMS-Setup-1.5.1.exe"></a></p>
+<p align="center" dir="rtl"><a href="https://github.com/egh79/ZISTA-HEMS-Downloads/releases/latest/download/ZISTA-HEMS-Setup.exe"><img width="286" src="assets/download.png" alt="دانلود مستقیم ZISTA-HEMS-Setup.exe"></a></p>
 
 <p align="center" dir="rtl">ویندوز ۶۴ بیتی &nbsp; · &nbsp; حدود ۷۰ کیلوبایت &nbsp; · &nbsp; رایگان و آفلاین &nbsp; · &nbsp; بدون نیاز به حساب گیت‌هاب</p>
 
@@ -12,7 +12,7 @@
 <h2 align="right" dir="rtl">نصب و اجرای زیستا</h2>
 
 <ol dir="rtl">
-<li>فایل <code dir="ltr">ZISTA-HEMS-Setup-1.5.1.exe</code> را از دکمه بالای صفحه دریافت و اجرا کنید. نصب برای حساب فعلی ویندوز انجام می‌شود.</li>
+<li>فایل <code dir="ltr">ZISTA-HEMS-Setup.exe</code> را از دکمه بالای صفحه دریافت و اجرا کنید. نصب برای حساب فعلی ویندوز انجام می‌شود.</li>
 <li>در پایان، برای باز شدن برنامه روی <code dir="ltr">Yes</code> بزنید. دفعات بعد میانبر <code dir="ltr">ZISTA HEMS</code> را روی دسکتاپ یا در منوی Start باز کنید.</li>
 <li>برنامه در مرورگر پیش‌فرض باز می‌شود. برای ادامه کار روی همان پروژه، همیشه از همان مرورگر و همان پروفایل استفاده کنید.</li>
 </ol>
@@ -93,14 +93,12 @@
 <details>
 <summary dir="rtl"><strong>مشخصات فایل و بررسی دانلود</strong></summary>
 
-<p align="right" dir="rtl">این نصب‌کننده امضای دیجیتال ندارد. برای مقایسه فایل با نسخه منتشرشده، در پوشه دانلود PowerShell را باز کنید و دستور زیر را اجرا کنید. اگر مقدار Hash با مقدار زیر یکسان نیست، فایل را اجرا نکنید.</p>
+<p align="right" dir="rtl">این نصب‌کننده امضای دیجیتال ندارد. در پوشه دانلود، دستور زیر را در PowerShell اجرا کنید. در <a href="https://github.com/egh79/ZISTA-HEMS-Downloads/releases/latest">صفحه آخرین انتشار</a>، بخش <code>Assets</code> را باز کنید و مقدار <code>SHA256</code> کنار همین نام فایل را با خروجی دستور مقایسه کنید. اگر این دو یکسان نیستند، فایل را اجرا نکنید.</p>
 
-<pre dir="ltr">Get-FileHash -Algorithm SHA256 .\ZISTA-HEMS-Setup-1.5.1.exe</pre>
-
-<pre dir="ltr">45EB4F4C12E9E1D137140E44AAE9FCBA0F3D549A08F260C84101BA0D5999E5AF</pre>
+<pre dir="ltr">Get-FileHash -Algorithm SHA256 .\ZISTA-HEMS-Setup.exe</pre>
 
 </details>
 
 ---
 
-<p align="center" dir="rtl"><a href="https://github.com/egh79/ZISTA-HEMS-Downloads/releases/download/v1.5.1/ZISTA-HEMS-Setup-1.5.1.exe">دانلود مستقیم ZISTA HEMS</a> &nbsp; · &nbsp; <a href="https://github.com/egh79">سایر نرم‌افزارهای احسان قادری</a></p>
+<p align="center" dir="rtl"><a href="https://github.com/egh79/ZISTA-HEMS-Downloads/releases/latest/download/ZISTA-HEMS-Setup.exe">دانلود مستقیم ZISTA HEMS</a> &nbsp; · &nbsp; <a href="https://github.com/egh79">سایر نرم‌افزارهای احسان قادری</a></p>
